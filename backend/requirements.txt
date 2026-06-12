@@ -1,0 +1,16 @@
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+pydantic==2.10.3
+pydantic-settings==2.7.0
+langgraph==0.2.56
+langchain-openai==0.2.12
+tree-sitter==0.25.2
+tree-sitter-python==0.23.6
+chromadb==0.5.23
+langfuse==2.57.10
+pytest==8.3.4
+mypy==1.13.0
+bandit==1.8.0
+semgrep==1.97.0; platform_system != "Windows"
+httpx==0.28.1
+python-dotenv==1.0.1
